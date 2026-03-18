@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tư liệu Hồ Chí Minh</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: url('background-war.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(to right, #8b0000, #cc0000);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* SECTION */
+.section {
+    padding: 50px;
+    margin: 30px auto;
+    max-width: 1000px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+    color: #b30000;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 18px;
+    text-align: justify;
+}
+
+/* IMAGES */
+.images {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.images img {
+    width: 22%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* VIDEO */
+.video-box {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.video-box video {
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    z-index: 100;
+}
+
+.modal img {
+    display: block;
+    margin: 5% auto;
+    max-width: 80%;
+    animation: zoomIn 0.4s ease;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close {
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* TANK ANIMATION */
+.tank {
+    position: fixed;
+    bottom: 10px;
+    width: 120px;
+    animation: tankMove 20s linear infinite;
+    z-index: 1;
+    opacity: 0.8;
+}
+
+.tank2 {
+    bottom: 60px;
+    animation-duration: 25s;
+}
+
+.tank3 {
+    bottom: 110px;
+    animation-duration: 30s;
+}
+
+@keyframes tankMove {
+    0% { left: -150px; }
+    100% { left: 100%; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- XE TĂNG -->
+<img src="tank.png" class="tank">
+<img src="tank.png" class="tank">
+<img src="tank.png" class="tank">
+
+<div class="header">
+    Cuộc đời vĩnh đại của một vĩ nhân
+</div>
+
+<!-- PHẦN 1 -->
+<div class="section">
+    <h2>Cuộc đời</h2>
+    <p>Chủ tịch Hồ Chí Minh (tên lúc nhỏ là Nguyễn Sinh Cung, tên khi đi học là Nguyễn Tất Thành, trong nhiều năm hoạt động cách mạng trước đây lấy tên là Nguyễn Ái Quốc), sinh ngày 19-5-1890 ở làng Kim Liên, xã Nam Liên (nay là xã Kim Liên), huyện Nam Đàn, tỉnh Nghệ An và mất ngày 2-9-1969 tại Hà Nội.
+Người sinh ra trong một gia đình: Bố là một nhà nho yêu nước, nguồn gốc nông dân; mẹ là nông dân; chị và anh đều tham gia chống Pháp và bị tù đày.
+
+Ngày 3-6-1911(*), Người ra nước ngoài, làm nhiều nghề, tham gia cuộc vận động cách mạng của nhân dân nhiều nước, đồng thời không ngừng đấu tranh cho độc lập, tự do của dân tộc mình. Chủ tịch Hồ Chí Minh là người Việt Nam đầu tiên ủng hộ Cách mạng Tháng Mười Nga vĩ đại và tìm thấy ở chủ nghĩa Mác-Lênin con đường giải phóng của giai cấp công nhân và nhân dân các nước thuộc địa. Năm 1920, Người tham gia thành lập Đảng Cộng sản Pháp tại Đại hội Tua. Năm 1921, người tham gia thành lập Hội Liên hiệp các dân tộc thuộc địa Pháp; xuất bản tờ báo Người cùng khổ ở Pháp (1922). Năm 1923, Người được bầu vào Ban Chấp hành Quốc tế Nông dân. Năm 1924, Người tham dự Đại hội lần thứ V của Quốc tế Cộng sản và được chỉ định là Uỷ viên thường trực Bộ Phương Đông, trực tiếp phụ trách Cục Phương Nam. Năm 1925, Người tham gia thành lập Hội Liên hiệp các dân tộc bị áp bức châu á, Xuất bản hai cuốn sách nổi tiếng: Bản án chế độ thực dân Pháp (1925) và Đường cách mệnh (1927).
+
+Năm 1925, Người thành lập Việt Nam thanh niên Cách mạng đồng chí Hội ở Quảng Châu (Trung Quốc) và tổ chức "Cộng sản đoàn" làm nòng cốt cho Hội đó, đào tạo cán bộ Cộng sản để lãnh đạo Hội và truyền bá chủ nghĩa Mác-Lênin vào Việt Nam.
+
+Ngày 3-2-1930, Người chủ tọa Hội nghị thành lập Đảng họp tại Cửu Long (gần Hương Cảng). Hội nghị đã thông qua Chính cương vắn tắt, Sách lược vắn tắt, Điều lệ Đảng do chính Người soạn thảo. Người ra lời kêu gọi nhân dịp thành lập Đảng Cộng sản Việt Nam (sau đổi là Đảng Cộng sản Đông Dương, rồi Đảng Lao động Việt Nam và nay là Đảng Cộng sản Việt Nam ).
+
+Từ năm 1930 đến 1940, Chủ tịch Hồ Chí Minh tiếp tục hoạt động cho sự nghiệp giải phóng của dân tộc Việt Nam của các dân tộc bị áp bức khác trong những điều kiện vô cùng gian khổ và khó khăn.
+Năm 1941, Người về nước, triệu tập Hội nghị lần thứ 8 của Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương, quyết định đường lối cứu nước, thành lập Việt Nam độc lập đồng minh Hội (Việt Minh), tổ chức lực lượng vũ trang giải phóng, chính sách căn cứ địa, lãnh đạo nhân dân khởi nghĩa từng phần và chuẩn bị tổng khởi nghĩa giành chính quyền trong cả nước.
+
+Sau Cách mạng Tháng Tám (1945) thắng lợi, ngày 2-9-1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa; tổ chức Tổng tuyển cử tự do trong cả nước, bầu Quốc hội và thông qua Hiến pháp dân chủ đầu tiên của Việt Nam. Quốc hội khóa I đã bầu Người làm Chủ tịch nước Việt Nam Dân chủ Cộng hòa (1946).
+
+Cùng với Trung ương Đảng, Chủ tịch Hồ Chí Minh lãnh đạo toàn Đảng, toàn quân, toàn dân Việt Nam phá tan âm mưu của đế quốc, giữ vững và củng cố chính quyền cách mạng.
+
+Ngày 19-12-1946, người kêu gọi cả nước kháng chiến chống thực dân Pháp xâm lược, bảo vệ độc lập, tự do của Tổ quốc, bảo vệ và phát triển những thành quả của Cách mạng Tháng Tám.
+
+Tại Đại hội lần thứ II của Đảng (1951), Người được bầu làm Chủ tịch Ban Chấp hành Trung ương Đảng. Dưới sự lãnh đạo của Trung ương Đảng, đứng đầu là Chủ tịch Hồ Chí Minh, cuộc kháng chiến của nhân dân Việt Nam chống thực dân Pháp xâm lược đã giành được thắng lợi to lớn, kết thúc bằng chiến thắng vĩ đại Điện Biên Phủ (1954).
+
+Sau khi miền Bắc được hoàn toàn giải phóng (1955) Trung ương Đảng và Chủ tịch Hồ Chí Minh đề ra hai nhiệm vụ chiến lược của cách mạng Việt Nam là tiến hành cách mạng xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội ở miền Bắc, đồng thời đấu tranh giải phóng miền Nam, thực hiện thống nhất nước nhà, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước.
+
+Đại hội lần thứ III của Đảng (1960) đã nhất trí bầu lại Chủ tịch Hồ Chí Minh làm Chủ tịch Ban Chấp hành Trung ương Đảng Lao động Việt Nam. Quốc hội khóa II, khóa III đã bầu Người làm Chủ tịch nước Việt Nam Dân chủ Cộng hòa.
+
+Cùng với Ban Chấp hành Trung ương Đảng, Chủ tịch Hồ Chí Minh lãnh đạo cuộc kháng chiến vĩ đại của nhân dân Việt Nam chống chiến tranh xâm lược của đế quốc Mỹ; lãnh đạo sự nghiệp cải tạo xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội ở miền Bắc.
+Chủ tịch Hồ Chí Minh đã vận dụng sáng tạo chủ nghĩa Mác-Lênin vào điều kiện cụ thể của Việt Nam, đề ra đường lối đúng đắn đưa cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác. Người sáng lập ra Đảng Mácxít-Lêninnít ở Việt Nam, sáng lập ra Mặt trận dân tộc thống nhất Việt Nam, sáng lập ra các lực lượng vũ trang nhân dân Việt Nam và sáng lập ra nước Việt Nam Dân chủ Cộng hòa, góp phần tăng cường đoàn kết quốc tế. Người là tấm gương sáng của tinh thần tập thể, ý thức tổ chức và đạo đức cách mạng.
+
+Chủ tịch Hồ Chí Minh là người thầy vĩ đại của cách mạng Việt Nam, lãnh tụ kính yêu của giai cấp công nhân và của cả dân tộc Việt Nam, một chiến sĩ xuất sắc, một nhà hoạt động lỗi lạc của phong trào cộng sản quốc tế và phong trào giải phóng dân tộc.</p>
+
+    <div class="images">
+        <img src="anhr1.jpg" onclick="openModal(this)">
+        <img src="anhr2.jpg" onclick="openModal(this)">
+        <img src="anhr3.jpg" onclick="openModal(this)">
+    </div>
+
+    <div class="video-box">
+        <video controls>
+            <source src="video1.mp4" type="video/mp4">
+</video>
+    </div>
+</div>
+
+<!-- PHẦN 2 -->
+<div class="section">
+    <h2>Sự nghiệp</h2>
+    <p>Chủ tịch Hồ Chí Minh là một nhà ái quốc chân chính, nhà cách mạng sáng suốt, vị lãnh tụ thiên tài. Cuộc đời và sự nghiệp cách mạng của Người gắn liền với lịch sử vẻ vang của dân tộc Việt Nam. Người đã cống hiến trọn đời mình cho sự nghiệp giải phóng dân tộc của nhân dân Việt Nam, góp phần vào cuộc đấu tranh chung của các dân tộc vì hòa bình, độc lập, dân chủ và tiến bộ xã hội. Năm 1987, Tổ chức Giáo dục, Khoa học và Văn hóa Liên hợp quốc (UNESCO) đã tôn vinh Hồ Chí Minh là "Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất của Việt Nam".
+Giai đoạn từ năm 1890 đến năm 1911
+
+Chủ tịch Hồ Chí Minh (tên lúc nhỏ là Nguyễn Sinh Cung, tên khi đi học là Nguyễn Tất Thành, khi hoạt động cách mạng trước đây lấy tên là Nguyễn Ái Quốc). Người sinh ngày 19/05/1890, tại quê mẹ là làng Hoàng Trù (thường gọi là làng Trùa) huyện Nam Đàn, tỉnh Nghệ An (nay thuộc xã Kim Liên, huyện Nam Đàn, tỉnh Nghệ An). Thân phụ là Nguyễn Sinh Sắc, thân mẫu là Hoàng Thị Loan. Người sinh ra trong một gia đình nhà Nho yêu nước, ngay từ thuở nhỏ đã tiếp thu được truyền thống yêu nước, lòng nhân ái từ gia đình và quê hương đất nước. Trong thời gian 10 năm sống ở Huế - trung tâm văn hóa, chính trị của đất nước, Người tiếp xúc với nhiều sách báo Pháp, với nền văn hóa mới và những bàn luận về các phong trào chống Pháp của các sĩ phu yêu nước.  
+
+Sống trong hoàn cảnh đất nước chìm dưới ách đô hộ của thực dân Pháp, Người đã chứng kiến sự đối lập giữa cuộc sống lao động nghèo khổ của nhân dân với cảnh sống xa hoa, phè phỡn của bọn thực dân Pháp. Người đã thấy được những  cuộc biểu tình chống sưu thuế của nông dân bị đàn áp dã man và sự thất bại của các phong trào yêu nước. Theo Người, muốn cứu nước phải tìm ra một con đường cách mạng mới. Có thể nói, tình yêu quê hương, đất nước và gia đình đã hình thành nên người thanh niên Nguyễn Tất Thành một nhân cách giàu lòng yêu nước, có hoài bão cứu nước cứu dân và thấu hiểu được sức mạnh của ý chí độc lập tự cường của dân tộc. Với một ý chí nghị lực phi thường, Người đã quyết tâm tìm cách sang Pháp và các nước phương Tây, Người khẳng định: "Tôi muốn ra nước ngoài xem, xem nước Pháp và các nước khác. Sau khi xem xét họ làm như thế nào, tôi sẽ trở về giúp đồng bào chúng ta". Người cho rằng dân tộc Việt Nam đang là một dân tộc mất quyền độc lập và nhiệm vụ của những người Việt Nam yêu nước là phải đấu tranh giành lại quyền độc lập.
+
+Giai đoạn từ năm 1911 đến năm 1920
+Để thực hiện hoài bão của mình, ngày 05/06/1911, Người lên con tàu Đô đốc Latútsơ Tơrêvin, từ bến cảng Nhà Rồng, thành phố Sài Gòn (nay là thành phố Hồ Chí Minh) rời Tổ quốc đi sang Pháp. Người vừa lao động để kiếm sống, vừa học tập, nghiên cứu các học thuyết cách mạng. Khi trả lời phỏng vấn một nhà báo Nga, Người nói: "Khi tôi độ mười ba tuổi, lần đầu tiên tôi được nghe ba chữ Pháp Tự do, Bình đẳng, Bác ái…Tôi rất muốn làm quen với nền văn minh Pháp, muốn tìm xem những gì ẩn giấu đằng sau những chữ ấy" (1). Khi được chứng kiến ở Pháp cũng có những người nghèo như ở Việt Nam, Người nhận ra rằng những người Pháp trên đất Pháp tốt và lịch sự hơn những bọn thực dân Pháp ở Đông Dương. Từ năm 1911 đến năm 1917, Người đã đến nhiều nước ở châu Á, châu Âu, châu Phi, châu Mỹ đã tận mắt thấy cuộc sống khổ cực của nhân dân và những tội ác, thủ đoạn của chủ nghĩa thực dân. Người cho rằng nhân dân lao động các nước, trong đó có giai cấp công nhân, đều bị bóc lột có thể là bạn của nhau, còn chủ nghĩa đế quốc, bọn thực dân ở đâu cũng là kẻ bóc lột, là kẻ thù của nhân dân lao động. Năm 1917, Người tham gia phong trào công nhân Pháp đấu tranh chống chủ nghĩa thực dân.
+
+Năm 1919, Người tham gia "Hội những người Việt Nam yêu nước" vào Đảng Xã hội Pháp- đảng của giai cấp công nhân Pháp, theo Người đây là tổ chức theo đuổi lý tưởng cao quý của Đại Cách mạng Pháp: Tự do, Bình đẳng, Bác ái. Người đã cùng với một số nhà yêu nước Việt Nam thảo ra bản Yêu sách của nhân dân An Nam lấy tên Nguyễn Ái Quốc gửi Hội nghị Vécxây đòi quyền tự do dân chủ cho nhân dân Việt Nam. Đây là tiếng nói chính nghĩa đầu tiên của đại biểu phong trào giải phóng dân tộc. Người khẳng định các dân tộc muốn được giải phóng chỉ có thể dựa vào sức của bản thân mình, Người viết: "Muốn được giải phóng, các dân tộc chỉ có thể trông cậy vào mình, trông cậy vào lực lượng của bản thân mình" (2).
+Tháng 7/1920, Người đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I.Lênin trên báo L'Humanité (Nhân Đạo). Khi đọc Luận cương của Lênin, Người hiểu hơn về chủ nghĩa Lênin, Quốc tế Cộng sản, về cách mạng vô sản, về phong trào giải phóng dân tộc trên thế giới, Người viết: "Luận cương của Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao! Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: Hỡi đồng bào bị đọa đày đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta"(3). Từ bản Luận cương của Lênin, Người đã tìm thấy phương hướng và đường lối cơ bản của phong trào cách mạng giải phóng dân tộc theo con đường cách mạng vô sản, trong đó có cách mạng Việt Nam. Nguyễn Ái Quốc đến với chủ nghĩa Lênin, từ một người Việt Nam yêu nước trở thành người cộng sản Việt Nam đầu tiên. Đây là bước ngoặt quan trọng trong cuộc đời hoạt động cách mạng của Người, một sự chuyển biến về chất, kết hợp nhuần nhuyễn giữa chủ nghĩa yêu nước với chủ nghĩa quốc tế vô sản, độc lập dân tộc với chủ nghĩa xã hội.
+
+Giai đoạn từ năm 1920 đến năm 1930
+
+Cùng với những nhà hoạt động cách mạng của các thuộc địa Pháp, Người thành lập Hội liên hiệp các dân tộc thuộc địa và xuất bản báo Người cùng khổ (Le Paria) bằng tiếng Pháp vào năm 1922. Trong bài Lời kêu gọi đăng ở số báo đầu tiên, Người cũng chỉ ra mục đích của tờ báo là đấu tranh để giải phóng con người. Trong thời gian hoạt động ở Quốc tế Cộng sản, Người chỉ ra tình cảnh của giai cấp công nhân, nông dân nghèo ở các nước thuộc địa đang chết dần vì đói rét, bệnh tật và kêu gọi Quốc tế Cộng sản giúp đỡ họ.
+Năm 1925, Người đã viết tác phẩm Bản án chế độ thực dân Pháp, nhằm tố cáo tội ác của chủ nghĩa thực dân Pháp, nêu rõ nỗi thống khổ và sức mạnh của nhân dân các nước thuộc địa. Tại Quảng Châu, Nguời thành lập Việt Nam Thanh niên cách mạng đồng chí hội mở lớp huấn luyện, đào tạo trực tiếp cán bộ cho cách mạng Việt Nam, ra báo Thanh niên bằng tiếng Việt. Đây là tờ báo cách mạng đầu tiên của Việt Nam nhằm truyền bá chủ nghĩa Mác- Lênin và lý luận cách mạng cho những người yêu nước. Các bài giảng của Người tại lớp huấn luyện được tập hợp in thành cuốn Đường Cách mệnh (1927) đề cập nhiều nội dung, nhiều vấn đề trong đường lối và phương pháp cách mạng Việt Nam. Đây là một trong những văn kiện lý luận đầu tiên của Đảng, đặt cơ sở tư tưởng cho đường lối cách mạng Việt Nam sau này. Ngoài ra, Người còn viết rất nhiều tác phẩm và nhiều bài trên báo Việt Nam độc lập, với nội dung ca ngợi truyền thống yêu nước, tinh thần đoàn kết, quật cường của dân tộc, kêu gọi các tầng lớp nhân dân tham gia vào các hội, đoàn thể cứu quốc, kêu gọi các đảng cộng sản ở chính quốc phải giúp đỡ phong trào giải phóng ở thuộc địa. Thông qua báo chí và các hoạt động thực tiễn, Người tích cực truyền bá chủ nghĩa Mác – Lênin vào phong trào công nhân và phong trào yêu nước Việt Nam; Người đẩy mạnh việc tuyên truyền, giáo dục, khơi dậy tinh thần dân tộc, hướng dẫn xây dựng lực lượng chính trị và lực lượng vũ trang góp phần tạo ra một cao trào cứu nước mạnh mẽ để đón thời cơ, tiến tới tổng khởi nghĩa giành độc lập, tự do cho dân tộc.
+Sức mạnh to lớn của nhân dân chỉ phát huy khi được tập hợp, đoàn kết và được lãnh đạo bởi một tổ chức chính trị, Người khẳng định: "Lực lượng của giai cấp công nhân và nhân dân lao động là rất to lớn, là vô cùng vô tận. Nhưng lực lượng ấy cần có Đảng lãnh đạo mới chắc chắn thắng lợi"(4). Người chỉ rõ cách mạng Việt Nam phải có đảng lãnh đạo, có chủ nghĩa Mác-Lênin làm nòng cốt. Năm 1930, Người chủ trì Hội nghị hợp nhất ba tổ chức cộng sản, thành lập ra một Đảng Cộng sản thống nhất lấy tên là Đảng Cộng sản Việt Nam. Thông qua Chính cương vắn tắt, Sách lược vắn tắt, Điều lệ vắn tắt do Nguyễn Ái Quốc dự thảo, các văn kiện này trở thành Cương lĩnh chính trị đầu tiên của Đảng. Bản Cương lĩnh chính trị thể hiện rõ sự vận dụng sáng tạo và phát triển chủ nghĩa Mác-Lênin trong việc giải quyết mối quan hệ giai cấp-dân tộc- quốc tế về đường lối cách mạng Việt Nam. Đảng Cộng sản Việt Nam ra đời mở đầu một thời kỳ mới trong lịch sử dân tộc, đưa nhân dân Việt Nam bước vào cuộc đấu tranh vì độc lập, tự do cùng các dân tộc bị áp bức, đấu tranh giải phóng dân tộc, xóa bỏ hệ thống thuộc địa của chủ nghĩa đế quốc, góp phần giải phóng loài người khỏi bóc lột và bất công. Người đã hoàn thành sứ mệnh lịch sử, trở thành Người sáng lập Đảng Cộng sản Việt Nam với Cương lĩnh chính trị đúng đắn đã chấm dứt cuộc khủng hoảng về đường lối, phương pháp và tổ chức lãnh đạo cách mạng Việt Nam.
+
+Giai đoạn từ năm 1930 đến năm 1945
+Năm 1930, Đảng Cộng sản Việt Nam ra đời mở đầu cho một thời kỳ mới trong lịch sử của dân tộc. Tuy Đảng vừa mới ra đời nhưng đã trực tiếp lãnh đạo cao trào cách mạng 1930-1931, đỉnh cao là Xô Viết Nghệ Tĩnh. Người kêu gọi một số tổ chức quốc tế, các đảng anh em có những hình thức phối hợp đấu tranh nhằm động viên, giúp đỡ phong trào về vật chất và tinh thần. Bên cạnh đó, Người còn thẳng thắn góp ý phê bình Đảng còn kém đường bí mật công tác, nhắc nhở Đảng phải tìm cách bảo vệ cán bộ, không để kẻ thù tìm cách bắt giữ hết cán bộ của ta. Người không chỉ kêu gọi sự giúp đỡ phong trào mà còn ngăn chặn sự đàn áp đẫm máu của bọn đế quốc, nhờ đó mà Ban Chấp hành Quốc tế Cộng sản đã ca ngợi cuộc đấu tranh anh dũng của nhân dân Việt Nam dưới sự lãnh đạo của Đảng, đồng thời đánh giá cao công lao to lớn của Người.
+
+Tháng 10/1930, Hội nghị Trung ương Đảng đã họp và ra nghị quyết: Hội nghị hiệp nhất Đảng do Nguyễn Ái Quốc chủ trì là phạm sai lầm, chỉ lo đến việc phản đế mà quên lợi ích giai cấp đấu tranh, việc phân chia thành trung, tiểu, đại địa chủ trong sách lược của Đảng là không đúng nên Hội nghị đã bỏ tên "Đảng Cộng sản Việt Nam" mà lấy tên là "Đảng Cộng sản Đông Dương" hoạt động theo như chỉ thị của Quốc tế Cộng sản. Bên cạnh đó, Đại hội I của Đảng Cộng sản Đông Dương ở Ma Cao vẫn cử đồng chí Nguyễn Ái Quốc là đại biểu chính thức của Đảng đi dự Đại hội VII Quốc tế Cộng sản. Điều đó chứng tỏ quan điểm và uy tín của Người trong Đảng vẫn rất lớn.
+
+Tháng 10/1934, Người được vào học Trường Quốc tế Lênin, Người học đầy đủ các môn lý luận cơ bản của chủ nghĩa Mác-Lênin và những phương pháp học tự nghiên cứu kết hợp vớ</p>
+
+    <div class="images">
+        <img src="anhr4.jpg" onclick="openModal(this)">
+        <img src="anhr5.jpg" onclick="openModal(this)">
+        <img src="anhr6.jpg" onclick="openModal(this)">
+    </div>
+
+    <div class="video-box">
+        <video controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+<!-- PHẦN 3 -->
+<div class="section">
+    <h2>Văn chương</h2>
+    <p> Hồ Chí Minh, ta đã quá quen thuộc với tên gọi này của Người trong lịch sử. Người không chỉ là một lãnh tụ vĩ đại của phong trào cách mạng Việt Nam mà còn là một nhà thơ, nhà văn kiệt xuất trong nền văn học Việt Nam hiện đại.
+Sinh thời, Bác Hồ không hề có ý định xây dựng cho mình một sự nghiệp văn chương và Người cũng không bao giờ tự nhận mình là nhà văn, nhà thơ hay nghệ sỹ mặc dù Bác rất yêu văn thơ và cũng rất đỗi tài hoa. Từ lúc còn tuổi thơ ấu với cội nguồn là con trai của nhà phó bảng, văn học đến với Bác một cách rất tự nhiên từ những câu thơ cha đọc, những cuộc trò chuyện của quan sai và từ chính những bài dạy của thầy, của ba và của ông. Từ hồi còn trẻ, Bác đã thể hiện mình là con người của thơ văn qua các bài thơ ngẫu hứng như “Trên đèo ngang” được Bác sáng tác lúc 5 tuổi khi cả gia đình Bác vượt qua Đèo Ngang để vào kinh đô Huế hay bài thơ “Ba ông phỗng” được sáng tác dựa trên hình ảnh núi non bộ,… Những cảnh vật đơn sơ những qua cách nhìn của Bác, lại là những bức họa những vấn đề Bác thắc mắc đặt ra. Là con người nhạy cảm với văn chương, với sự nghiệp học tập thời niên thiếu đã hình thành ra cho Người luận điểm ”văn chương là vũ khí sắc bén để đấu tranh cách mạng và cũng là phương tiện rất hữu hiệu để động viên chiến sĩ, đồng bào.” – thứ ảnh hưởng rất lớn đến các tác phẩm của Bác sau này.
+Văn chính luận là lĩnh vực nổi bật được Người sáng tác chủ yếu với mục đích đấu tranh chính trị, phục vụ cho sự nghiệp cách mạng, nhiệm vụ cách mạng của đất nước trong từng giai đoạn.
+Truyện và kí là lĩnh vực đặc sắc trong sự nghiệp của Hồ Chí Minh. Các tác phẩm này được Người viết chủ yếu bằng tiếng Pháp từ những ngày đầu sang xứ ngoại. Tác phẩm tiêu biểu thể loại phải kể đến là Tập Truyện và kí, bao gồm những sáng tác viết và đăng báo ở Pháp, chủ yếu là báo Nhân đạo - cơ quan ngôn luận của Đảng Cộng sản Pháp.
+Ngoài văn xuôi, Bác còn để lại một di sản thơ ca vô cùng quan trọng bao gồm thơ ca thơ ca tuyên truyền cách mạng và thơ ca trữ tình. Với khoảng 250 bài thơ, trong đó có hơn 100 bài thơ chữ Hán, được sáng tác chủ yếu từ khi về nước (1941) cho tới cuối đời viết bằng Tiếng Hán và Tiếng Việt.</p>
+
+    <div class="images">
+        <img src="anhr7.jpg" onclick="openModal(this)">
+        <img src="anhr8.jpg" onclick="openModal(this)">
+        <img src="anhr9.jpg" onclick="openModal(this)">
+        <img src="anhr10.jpg" onclick="openModal(this)">
+    </div>
+
+    <div class="video-box">
+        <video controls>
+            <source src="video3.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+<!-- MODAL -->
+<div id="myModal" class="modal" onclick="outsideClick(event)">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg">
+</div>
+
+<script>
+function openModal(img) {
+    document.getElementById("myModal").style.display = "block";
+    document.getElementById("modalImg").src = img.src;
+}
+
+function closeModal() {
+    document.getElementById("myModal").style.display = "none";
+}
+
+function outsideClick(e) {
+    if (e.target.id === "myModal") {
+        closeModal();
+    }
+}
+</script>
+
+</body>
+</html>
